@@ -1,0 +1,24 @@
+{
+  "version": "market_e19",
+  "scored_rows": 1,
+  "first_asof": "2026-11-05",
+  "last_asof": "2026-11-05",
+  "by_horizon": {
+    "20D": {
+      "n": 1,
+      "n_dates": 1,
+      "log_loss": 1.3526468417076727,
+      "log_loss_prior": 0.9423295274477702,
+      "gain_vs_prior": -0.4103173142599025,
+      "auroc_up_vs_down": NaN,
+      "hit_rate_argmax": 0.0,
+      "class_freq": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "gain_ci95": null,
+      "note": "fewer than 20 scored dates: no interval yet"
+    }
+  }
+}

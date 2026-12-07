@@ -1,53 +1,69 @@
 {
   "version": "v1.2",
-  "scored_rows": 2483,
+  "scored_rows": 3462,
   "first_asof": "2026-11-13",
   "last_asof": "2026-11-23",
   "by_horizon": {
-    "1D": {
-      "n": 993,
-      "n_dates": 2,
-      "log_loss": 1.0552989210470982,
-      "log_loss_prior": 1.0737721649452021,
-      "gain_vs_prior": 0.018473243898103897,
-      "auroc_up_vs_down": 0.5453422583472787,
-      "hit_rate_argmax": 0.44511581067472306,
+    "10D": {
+      "n": 495,
+      "n_dates": 1,
+      "log_loss": 0.9740185172911906,
+      "log_loss_prior": 1.0458334422335542,
+      "gain_vs_prior": 0.07181492494236363,
+      "auroc_up_vs_down": 0.5386865584320608,
+      "hit_rate_argmax": 0.5797979797979798,
       "class_freq": [
-        0.283987915407855,
-        0.4471299093655589,
-        0.2688821752265861
+        0.3212121212121212,
+        0.591919191919192,
+        0.08686868686868687
+      ],
+      "gain_ci95": null,
+      "note": "fewer than 20 scored dates: no interval yet"
+    },
+    "1D": {
+      "n": 989,
+      "n_dates": 2,
+      "log_loss": 1.0559859855799936,
+      "log_loss_prior": 1.0745600070516894,
+      "gain_vs_prior": 0.018574021471695845,
+      "auroc_up_vs_down": 0.5449928011518157,
+      "hit_rate_argmax": 0.44388270980788674,
+      "class_freq": [
+        0.2851365015166835,
+        0.44590495449949447,
+        0.268958543983822
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet"
     },
     "2D": {
-      "n": 993,
+      "n": 989,
       "n_dates": 2,
-      "log_loss": 1.0980623073338345,
-      "log_loss_prior": 1.1207405153367862,
-      "gain_vs_prior": 0.022678208002951727,
-      "auroc_up_vs_down": 0.6790507007583277,
-      "hit_rate_argmax": 0.3564954682779456,
+      "log_loss": 1.0986245162792,
+      "log_loss_prior": 1.1216078838417738,
+      "gain_vs_prior": 0.022983367562573687,
+      "auroc_up_vs_down": 0.6786696151087737,
+      "hit_rate_argmax": 0.35490394337714865,
       "class_freq": [
-        0.35850956696878145,
-        0.3564954682779456,
-        0.2849949647532729
+        0.35995955510616784,
+        0.35490394337714865,
+        0.2851365015166835
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet"
     },
     "5D": {
-      "n": 497,
-      "n_dates": 1,
-      "log_loss": 1.330505162499242,
-      "log_loss_prior": 1.2661666119376451,
-      "gain_vs_prior": -0.06433855056159676,
-      "auroc_up_vs_down": 0.44484702093397743,
-      "hit_rate_argmax": 0.13883299798792756,
+      "n": 989,
+      "n_dates": 2,
+      "log_loss": 1.199605827315992,
+      "log_loss_prior": 1.162465381087355,
+      "gain_vs_prior": -0.03714044622863688,
+      "auroc_up_vs_down": 0.561506835494123,
+      "hit_rate_argmax": 0.27401415571284127,
       "class_freq": [
-        0.8329979879275654,
-        0.14285714285714285,
-        0.02414486921529175
+        0.4661274014155713,
+        0.2730030333670374,
+        0.2608695652173913
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet"

@@ -1,15 +1,15 @@
 {
   "version": "market_e19",
-  "scored_rows": 1,
+  "scored_rows": 2,
   "first_asof": "2026-11-05",
-  "last_asof": "2026-11-05",
+  "last_asof": "2026-11-06",
   "by_horizon": {
     "20D": {
-      "n": 1,
-      "n_dates": 1,
-      "log_loss": 1.3526468417076727,
+      "n": 2,
+      "n_dates": 2,
+      "log_loss": 1.244941770676275,
       "log_loss_prior": 0.9423295274477702,
-      "gain_vs_prior": -0.4103173142599025,
+      "gain_vs_prior": -0.3026122432285049,
       "auroc_up_vs_down": NaN,
       "hit_rate_argmax": 0.0,
       "class_freq": [

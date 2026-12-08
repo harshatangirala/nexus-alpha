@@ -1,197 +1,197 @@
 {
   "version": "v2",
-  "scored_rows": 54201,
+  "scored_rows": 57832,
   "first_asof": "2026-11-05",
-  "last_asof": "2026-11-23",
+  "last_asof": "2026-12-04",
   "by_horizon": {
     "10D": {
-      "n": 2953,
+      "n": 2965,
       "n_dates": 6,
-      "log_loss": 1.067008555538601,
-      "log_loss_prior": 1.1016092931799006,
-      "gain_vs_prior": 0.03460073764129956,
-      "auroc_up_vs_down": 0.4889017881263736,
-      "hit_rate_argmax": 0.48459194039959363,
+      "log_loss": 1.0669082157451963,
+      "log_loss_prior": 1.1011834844809545,
+      "gain_vs_prior": 0.034275268735758146,
+      "auroc_up_vs_down": 0.502780204094676,
+      "hit_rate_argmax": 0.48431703204047216,
       "class_freq": [
-        0.4354893328818151,
-        0.4923806298679309,
-        0.07213003725025398
+        0.43372681281618886,
+        0.4924114671163575,
+        0.07386172006745363
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 5,
-        "mean_rank_ic": 0.11429005496854601,
-        "mean_quintile_spread_gross": 0.015892675269652864,
+        "mean_rank_ic": 0.11361716953078245,
+        "mean_quintile_spread_gross": 0.01618262731781418,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "11D": {
-      "n": 2953,
+      "n": 2965,
       "n_dates": 6,
-      "log_loss": 1.0387020669415954,
-      "log_loss_prior": 1.085574617251819,
-      "gain_vs_prior": 0.04687255031022364,
-      "auroc_up_vs_down": 0.43248647104688237,
-      "hit_rate_argmax": 0.5204876396884525,
+      "log_loss": 1.0387687906610619,
+      "log_loss_prior": 1.0851235279923344,
+      "gain_vs_prior": 0.04635473733127249,
+      "auroc_up_vs_down": 0.4448961718929897,
+      "hit_rate_argmax": 0.5200674536256323,
       "class_freq": [
-        0.3951913308499831,
-        0.5296308838469354,
-        0.07517778530308161
+        0.3935919055649241,
+        0.5298482293423271,
+        0.07655986509274873
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 5,
-        "mean_rank_ic": 0.04213440136767974,
-        "mean_quintile_spread_gross": 0.005006298414403995,
+        "mean_rank_ic": 0.041342785569713124,
+        "mean_quintile_spread_gross": 0.00493105201649372,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "12D": {
-      "n": 2953,
+      "n": 2964,
       "n_dates": 6,
-      "log_loss": 1.0088806258534508,
-      "log_loss_prior": 1.0657590501502412,
-      "gain_vs_prior": 0.05687842429679035,
-      "auroc_up_vs_down": 0.4466696454827019,
-      "hit_rate_argmax": 0.5550287842871656,
+      "log_loss": 1.009034232592534,
+      "log_loss_prior": 1.0654407393261398,
+      "gain_vs_prior": 0.0564065067336057,
+      "auroc_up_vs_down": 0.45710442705991666,
+      "hit_rate_argmax": 0.5546558704453441,
       "class_freq": [
-        0.3423636979343041,
-        0.5699288858787673,
-        0.08770741618692855
+        0.3410931174089069,
+        0.569838056680162,
+        0.08906882591093117
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 5,
-        "mean_rank_ic": 0.0190064811342033,
-        "mean_quintile_spread_gross": -0.0019873978720514668,
+        "mean_rank_ic": 0.021315860725862307,
+        "mean_quintile_spread_gross": -0.0012256287887078374,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "13D": {
-      "n": 2953,
+      "n": 2962,
       "n_dates": 6,
-      "log_loss": 0.9999517112635457,
-      "log_loss_prior": 1.0597424731763092,
-      "gain_vs_prior": 0.05979076191276356,
-      "auroc_up_vs_down": 0.4271859221959325,
-      "hit_rate_argmax": 0.5611242803928208,
+      "log_loss": 1.0001875973061969,
+      "log_loss_prior": 1.059493012853204,
+      "gain_vs_prior": 0.05930541554700719,
+      "auroc_up_vs_down": 0.43424503871169606,
+      "hit_rate_argmax": 0.5607697501688048,
       "class_freq": [
-        0.31594988147646463,
-        0.576363020656959,
-        0.10768709786657636
+        0.3149898717083052,
+        0.5762997974341662,
+        0.1087103308575287
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 5,
-        "mean_rank_ic": -0.022435971079910393,
-        "mean_quintile_spread_gross": -0.01195114378269424,
+        "mean_rank_ic": -0.022745654416424583,
+        "mean_quintile_spread_gross": -0.012096775324710828,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "14D": {
-      "n": 2953,
+      "n": 2960,
       "n_dates": 6,
-      "log_loss": 0.9986950335515692,
-      "log_loss_prior": 1.0553906430446691,
-      "gain_vs_prior": 0.05669560949309993,
-      "auroc_up_vs_down": 0.428173698213607,
-      "hit_rate_argmax": 0.5584151710125296,
+      "log_loss": 0.9988951775269249,
+      "log_loss_prior": 1.0552002514232184,
+      "gain_vs_prior": 0.05630507389629347,
+      "auroc_up_vs_down": 0.43287126473609316,
+      "hit_rate_argmax": 0.5581081081081081,
       "class_freq": [
-        0.296986115814426,
-        0.5811039620724687,
-        0.12190992211310532
+        0.2962837837837838,
+        0.581081081081081,
+        0.12263513513513513
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 5,
-        "mean_rank_ic": -0.06564719055952932,
-        "mean_quintile_spread_gross": -0.016755117341877016,
+        "mean_rank_ic": -0.06574883939588112,
+        "mean_quintile_spread_gross": -0.01721172182249545,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "15D": {
-      "n": 2474,
-      "n_dates": 5,
-      "log_loss": 0.9975525627573828,
-      "log_loss_prior": 1.0536931524656505,
-      "gain_vs_prior": 0.05614058970826774,
-      "auroc_up_vs_down": 0.4420841822059008,
-      "hit_rate_argmax": 0.5602263540824576,
+      "n": 2959,
+      "n_dates": 6,
+      "log_loss": 1.0010028213955964,
+      "log_loss_prior": 1.05725923688028,
+      "gain_vs_prior": 0.05625641548468363,
+      "auroc_up_vs_down": 0.4433653615900383,
+      "hit_rate_argmax": 0.5549172017573505,
       "class_freq": [
-        0.28577202910266775,
-        0.582053354890865,
-        0.13217461600646727
+        0.29401824940858395,
+        0.5762081784386617,
+        0.1297735721527543
+      ],
+      "gain_ci95": null,
+      "note": "fewer than 20 scored dates: no interval yet",
+      "rank": {
+        "dates": 5,
+        "mean_rank_ic": -0.04530287969473412,
+        "mean_quintile_spread_gross": -0.014387955332537367,
+        "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
+      }
+    },
+    "16D": {
+      "n": 2479,
+      "n_dates": 5,
+      "log_loss": 1.0003712751494573,
+      "log_loss_prior": 1.0590072097635221,
+      "gain_vs_prior": 0.0586359346140648,
+      "auroc_up_vs_down": 0.44835770290315746,
+      "hit_rate_argmax": 0.5534489713594192,
+      "class_freq": [
+        0.2928600242033078,
+        0.5760387252924566,
+        0.13110125050423557
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 4,
-        "mean_rank_ic": -0.05095701922177916,
-        "mean_quintile_spread_gross": -0.01637377609965459,
+        "mean_rank_ic": -0.032369069403308366,
+        "mean_quintile_spread_gross": -0.016891156340730663,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
-    "16D": {
-      "n": 1979,
+    "17D": {
+      "n": 1982,
       "n_dates": 4,
-      "log_loss": 0.991124098202182,
-      "log_loss_prior": 1.0524138252913493,
-      "gain_vs_prior": 0.061289727089167356,
-      "auroc_up_vs_down": 0.4533687884327738,
-      "hit_rate_argmax": 0.5634158665992925,
+      "log_loss": 1.0088056448823166,
+      "log_loss_prior": 1.0606732709851985,
+      "gain_vs_prior": 0.05186762610288187,
+      "auroc_up_vs_down": 0.45890494998597736,
+      "hit_rate_argmax": 0.5423814328960646,
       "class_freq": [
-        0.2764022233451238,
-        0.5846387064173825,
-        0.13895907023749368
+        0.2840565085771948,
+        0.5625630676084763,
+        0.15338042381432895
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 3,
-        "mean_rank_ic": -0.05376265662302072,
-        "mean_quintile_spread_gross": -0.02217052234880614,
-        "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
-      }
-    },
-    "17D": {
-      "n": 1484,
-      "n_dates": 3,
-      "log_loss": 1.0098477205829506,
-      "log_loss_prior": 1.0544089163211576,
-      "gain_vs_prior": 0.04456119573820705,
-      "auroc_up_vs_down": 0.45195832152247645,
-      "hit_rate_argmax": 0.5390835579514824,
-      "class_freq": [
-        0.26212938005390835,
-        0.5606469002695418,
-        0.17722371967654987
-      ],
-      "gain_ci95": null,
-      "note": "fewer than 20 scored dates: no interval yet",
-      "rank": {
-        "dates": 2,
-        "mean_rank_ic": -0.09156625293556761,
-        "mean_quintile_spread_gross": -0.03493417386182211,
+        "mean_rank_ic": -0.04625689576175993,
+        "mean_quintile_spread_gross": -0.01939375489556552,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "18D": {
-      "n": 1484,
+      "n": 1485,
       "n_dates": 3,
-      "log_loss": 1.0217973138893417,
-      "log_loss_prior": 1.0617637430827414,
-      "gain_vs_prior": 0.039966429193399655,
+      "log_loss": 1.0219847145584477,
+      "log_loss_prior": 1.06165071369319,
+      "gain_vs_prior": 0.039665999134742336,
       "auroc_up_vs_down": 0.4663316493207419,
-      "hit_rate_argmax": 0.5195417789757413,
+      "hit_rate_argmax": 0.5191919191919192,
       "class_freq": [
-        0.2715633423180593,
-        0.5411051212938005,
-        0.18733153638814015
+        0.2713804713804714,
+        0.5414141414141415,
+        0.1872053872053872
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
@@ -203,238 +203,244 @@
       }
     },
     "19D": {
+      "n": 1484,
+      "n_dates": 3,
+      "log_loss": 1.0135860727146304,
+      "log_loss_prior": 1.062120965388561,
+      "gain_vs_prior": 0.04853489267393063,
+      "auroc_up_vs_down": 0.44597473894348894,
+      "hit_rate_argmax": 0.5350404312668463,
+      "class_freq": [
+        0.2742587601078167,
+        0.5532345013477089,
+        0.1725067385444744
+      ],
+      "gain_ci95": null,
+      "note": "fewer than 20 scored dates: no interval yet",
+      "rank": {
+        "dates": 2,
+        "mean_rank_ic": -0.025836895682238174,
+        "mean_quintile_spread_gross": -0.007221790327675122,
+        "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
+      }
+    },
+    "1D": {
+      "n": 3956,
+      "n_dates": 8,
+      "log_loss": 1.0173934522296104,
+      "log_loss_prior": 1.0363213839877907,
+      "gain_vs_prior": 0.018927931758180305,
+      "auroc_up_vs_down": 0.502745346438848,
+      "hit_rate_argmax": 0.5083417593528817,
+      "class_freq": [
+        0.26238624873609706,
+        0.5080889787664308,
+        0.2295247724974722
+      ],
+      "gain_ci95": null,
+      "note": "fewer than 20 scored dates: no interval yet",
+      "rank": {
+        "dates": 7,
+        "mean_rank_ic": 0.045218598285174445,
+        "mean_quintile_spread_gross": 0.00156412702852993,
+        "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
+      }
+    },
+    "20D": {
       "n": 990,
       "n_dates": 2,
-      "log_loss": 1.0235635107416707,
-      "log_loss_prior": 1.0603512560945287,
-      "gain_vs_prior": 0.036787745352858,
-      "auroc_up_vs_down": 0.41856569670055704,
-      "hit_rate_argmax": 0.5171717171717172,
+      "log_loss": 1.0337916537797254,
+      "log_loss_prior": 1.0657305787142863,
+      "gain_vs_prior": 0.031938924934560964,
+      "auroc_up_vs_down": 0.3829721362229102,
+      "hit_rate_argmax": 0.51010101010101,
       "class_freq": [
-        0.2606060606060606,
-        0.5383838383838384,
-        0.201010101010101
+        0.27474747474747474,
+        0.5333333333333333,
+        0.1919191919191919
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 1,
-        "mean_rank_ic": -0.09848381206154729,
-        "mean_quintile_spread_gross": -0.029824622135811617,
+        "mean_rank_ic": -0.06257840914037857,
+        "mean_quintile_spread_gross": -0.028067761474963152,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
-    },
-    "1D": {
-      "n": 3448,
-      "n_dates": 7,
-      "log_loss": 1.0094626230224686,
-      "log_loss_prior": 1.025227923933985,
-      "gain_vs_prior": 0.0157653009115164,
-      "auroc_up_vs_down": 0.5027483340042042,
-      "hit_rate_argmax": 0.5243619489559165,
-      "class_freq": [
-        0.2236078886310905,
-        0.5240719257540604,
-        0.2523201856148492
-      ],
-      "gain_ci95": null,
-      "note": "fewer than 20 scored dates: no interval yet",
-      "rank": {
-        "dates": 6,
-        "mean_rank_ic": 0.05395759771619615,
-        "mean_quintile_spread_gross": 0.002704945100361391,
-        "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
-      }
-    },
-    "20D": {
-      "n": 495,
-      "n_dates": 1,
-      "log_loss": 1.038311185846533,
-      "log_loss_prior": 1.0628570910809465,
-      "gain_vs_prior": 0.024545905234413468,
-      "auroc_up_vs_down": 0.41875499866702215,
-      "hit_rate_argmax": 0.494949494949495,
-      "class_freq": [
-        0.2505050505050505,
-        0.5050505050505051,
-        0.24444444444444444
-      ],
-      "gain_ci95": null,
-      "note": "fewer than 20 scored dates: no interval yet"
     },
     "2D": {
-      "n": 3447,
+      "n": 3461,
       "n_dates": 7,
-      "log_loss": 1.0426244092600045,
-      "log_loss_prior": 1.0646199043851665,
-      "gain_vs_prior": 0.021995495125161968,
-      "auroc_up_vs_down": 0.6476772882756721,
-      "hit_rate_argmax": 0.4595300261096606,
+      "log_loss": 1.0417710387247623,
+      "log_loss_prior": 1.0636539008936219,
+      "gain_vs_prior": 0.021882862168859596,
+      "auroc_up_vs_down": 0.6479490619696344,
+      "hit_rate_argmax": 0.46142733314071077,
       "class_freq": [
-        0.24949231215549753,
-        0.45662895271250364,
-        0.29387873513199886
+        0.24848309737070212,
+        0.458537994799191,
+        0.2929789078301069
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 6,
-        "mean_rank_ic": 0.11075102256812223,
-        "mean_quintile_spread_gross": 0.00993418724518074,
+        "mean_rank_ic": 0.10925759254338686,
+        "mean_quintile_spread_gross": 0.009749309105855345,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "3D": {
-      "n": 3447,
+      "n": 3461,
       "n_dates": 7,
-      "log_loss": 1.0604057175358275,
-      "log_loss_prior": 1.0829988491184366,
-      "gain_vs_prior": 0.022593131582609116,
-      "auroc_up_vs_down": 0.642808470435859,
-      "hit_rate_argmax": 0.43196982883666957,
+      "log_loss": 1.060069572984952,
+      "log_loss_prior": 1.0822065326368424,
+      "gain_vs_prior": 0.02213695965189033,
+      "auroc_up_vs_down": 0.6426447323883746,
+      "hit_rate_argmax": 0.4334007512279688,
       "class_freq": [
-        0.3005512039454598,
-        0.42616768204235567,
-        0.2732811140121845
+        0.29962438601560243,
+        0.4279110083790812,
+        0.2724646056053164
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 6,
-        "mean_rank_ic": 0.07393355417180329,
-        "mean_quintile_spread_gross": 0.008895801469884689,
+        "mean_rank_ic": 0.07039787817416845,
+        "mean_quintile_spread_gross": 0.008735886240164295,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "4D": {
-      "n": 3447,
+      "n": 3461,
       "n_dates": 7,
-      "log_loss": 1.0757011962869516,
-      "log_loss_prior": 1.0923711647305567,
-      "gain_vs_prior": 0.016669968443605132,
-      "auroc_up_vs_down": 0.6561289447190378,
-      "hit_rate_argmax": 0.4281984334203655,
+      "log_loss": 1.0754101751025946,
+      "log_loss_prior": 1.0915586835200772,
+      "gain_vs_prior": 0.01614850841748261,
+      "auroc_up_vs_down": 0.6569573051911152,
+      "hit_rate_argmax": 0.42762207454492923,
       "class_freq": [
-        0.3449376269219611,
-        0.4194952132288947,
-        0.23556715984914417
+        0.34354232880670327,
+        0.42126553019358565,
+        0.23519214099971106
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 6,
-        "mean_rank_ic": 0.08441328614705768,
-        "mean_quintile_spread_gross": 0.007204347170405881,
+        "mean_rank_ic": 0.08300262877399767,
+        "mean_quintile_spread_gross": 0.007420831475802375,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "5D": {
-      "n": 3447,
+      "n": 3461,
       "n_dates": 7,
-      "log_loss": 1.1001256675284712,
-      "log_loss_prior": 1.109606169310845,
-      "gain_vs_prior": 0.009480501782373807,
-      "auroc_up_vs_down": 0.6369869114611169,
-      "hit_rate_argmax": 0.3974470554105019,
+      "log_loss": 1.0998097616833917,
+      "log_loss_prior": 1.1089238133230341,
+      "gain_vs_prior": 0.009114051639642406,
+      "auroc_up_vs_down": 0.6390604520515689,
+      "hit_rate_argmax": 0.3967061542906674,
       "class_freq": [
-        0.4012184508268059,
-        0.39860748476936464,
-        0.20017406440382943
+        0.39959549263218724,
+        0.3998844264663392,
+        0.20052008090147355
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 6,
-        "mean_rank_ic": 0.1053188876744388,
-        "mean_quintile_spread_gross": 0.009163773273116696,
+        "mean_rank_ic": 0.10673860067924945,
+        "mean_quintile_spread_gross": 0.00961769739788994,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "6D": {
-      "n": 3447,
+      "n": 3460,
       "n_dates": 7,
-      "log_loss": 1.1048251570434693,
-      "log_loss_prior": 1.1144792569450381,
-      "gain_vs_prior": 0.009654099901568847,
-      "auroc_up_vs_down": 0.6681213465027213,
-      "hit_rate_argmax": 0.4026689875253844,
+      "log_loss": 1.104643153264926,
+      "log_loss_prior": 1.1138556439174956,
+      "gain_vs_prior": 0.009212490652569683,
+      "auroc_up_vs_down": 0.670243705968482,
+      "hit_rate_argmax": 0.40202312138728324,
       "class_freq": [
-        0.4212358572671889,
-        0.40034812880765885,
-        0.1784160139251523
+        0.41965317919075146,
+        0.4014450867052023,
+        0.17890173410404625
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 6,
-        "mean_rank_ic": 0.10255528082399545,
-        "mean_quintile_spread_gross": 0.015498080646395745,
+        "mean_rank_ic": 0.10310297339692537,
+        "mean_quintile_spread_gross": 0.01581293818194567,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "7D": {
-      "n": 3447,
+      "n": 3459,
       "n_dates": 7,
-      "log_loss": 1.1059388106622492,
-      "log_loss_prior": 1.1103040751089936,
-      "gain_vs_prior": 0.004365264446744455,
-      "auroc_up_vs_down": 0.5758755930278845,
-      "hit_rate_argmax": 0.42065564258775745,
+      "log_loss": 1.1057521686073766,
+      "log_loss_prior": 1.1098523811442058,
+      "gain_vs_prior": 0.00410021253682924,
+      "auroc_up_vs_down": 0.5797186885924087,
+      "hit_rate_argmax": 0.4203527030933796,
       "class_freq": [
-        0.4250072526834929,
-        0.4232666086451987,
-        0.15172613867130838
+        0.42353281295172013,
+        0.42382191384793294,
+        0.15264527320034693
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 6,
-        "mean_rank_ic": 0.07979436360103472,
-        "mean_quintile_spread_gross": 0.00911338733195854,
+        "mean_rank_ic": 0.0778419770865711,
+        "mean_quintile_spread_gross": 0.009094384835426505,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "8D": {
-      "n": 3447,
+      "n": 3459,
       "n_dates": 7,
-      "log_loss": 1.0820359138781317,
-      "log_loss_prior": 1.0997876588914124,
-      "gain_vs_prior": 0.017751745013280695,
-      "auroc_up_vs_down": 0.5568852909886602,
-      "hit_rate_argmax": 0.4516971279373368,
+      "log_loss": 1.0818944142711915,
+      "log_loss_prior": 1.099447689275885,
+      "gain_vs_prior": 0.017553275004693614,
+      "auroc_up_vs_down": 0.5623160875975146,
+      "hit_rate_argmax": 0.45157559988435964,
       "class_freq": [
-        0.4067304902814041,
-        0.4563388453727879,
-        0.13693066434580795
+        0.40531945649031514,
+        0.4564903151199769,
+        0.13819022838970801
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 6,
-        "mean_rank_ic": 0.05386957290813044,
-        "mean_quintile_spread_gross": 0.0007584850011130481,
+        "mean_rank_ic": 0.050594499877625106,
+        "mean_quintile_spread_gross": 0.0007077602597745271,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },
     "9D": {
-      "n": 2953,
-      "n_dates": 6,
-      "log_loss": 1.105555529951902,
-      "log_loss_prior": 1.1135463726773154,
-      "gain_vs_prior": 0.007990842725413394,
-      "auroc_up_vs_down": 0.5396266550900803,
-      "hit_rate_argmax": 0.44700304774805283,
+      "n": 3459,
+      "n_dates": 7,
+      "log_loss": 1.0901253924002234,
+      "log_loss_prior": 1.1018973902502747,
+      "gain_vs_prior": 0.01177199785005123,
+      "auroc_up_vs_down": 0.5782824545271326,
+      "hit_rate_argmax": 0.4559121133275513,
       "class_freq": [
-        0.45885540128682695,
-        0.4547917372163901,
-        0.08635286149678294
+        0.41167967620699625,
+        0.45938132408210464,
+        0.12893899971089912
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
-        "dates": 5,
-        "mean_rank_ic": 0.11871477793275868,
-        "mean_quintile_spread_gross": 0.016817085502647176,
+        "dates": 6,
+        "mean_rank_ic": 0.10004018581540951,
+        "mean_quintile_spread_gross": 0.011277335460695486,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     }

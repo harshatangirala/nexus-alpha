@@ -4,8 +4,8 @@
  "results": {
   "v3_fund": {
    "sessions": 5,
-   "mean_ic": 0.03549909309548348,
-   "mean_ic_minus_ranker": 0.007511133488146618,
+   "mean_ic": 0.03858281572855878,
+   "mean_ic_minus_ranker": 0.011225635023108744,
    "p_ic_above_0": 0.0,
    "p_above_ranker": 0.0,
    "ranker_mean_ic": 0.02798795960733686,
@@ -13,8 +13,8 @@
   },
   "v3_alpha": {
    "sessions": 4,
-   "mean_ic": 0.04713965527973589,
-   "mean_ic_minus_ranker": -0.005074493974720395,
+   "mean_ic": 0.048409205351680085,
+   "mean_ic_minus_ranker": -0.003706894207398368,
    "p_ic_above_0": 0.0,
    "p_above_ranker": 1.0,
    "ranker_mean_ic": 0.02798795960733686,

@@ -1,7 +1,8 @@
 ticker,error
 AES,ValueError('only 1 usable daily bars from Yahoo for AES: insufficient history')
-AHT,ValueError('only 5 usable daily bars from Yahoo for AHT: insufficient history')
+AHT,ValueError('only 7 usable daily bars from Yahoo for AHT: insufficient history')
 BZH,ValueError('only 1 usable daily bars from Yahoo for BZH: insufficient history')
-PLCE,ValueError('only 104 usable daily bars from Yahoo for PLCE: insufficient history')
+PLCE,ValueError('only 107 usable daily bars from Yahoo for PLCE: insufficient history')
 ROKU,ValueError('only 1 usable daily bars from Yahoo for ROKU: insufficient history')
 TCBI,ValueError('only 11 usable daily bars from Yahoo for TCBI: insufficient history')
+TECH,ValueError('only 1 usable daily bars from Yahoo for TECH: insufficient history')

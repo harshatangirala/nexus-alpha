@@ -1,8 +1,8 @@
 {
   "version": "v1.2",
-  "scored_rows": 7897,
+  "scored_rows": 8374,
   "first_asof": "2026-11-13",
-  "last_asof": "2026-12-07",
+  "last_asof": "2026-12-16",
   "by_horizon": {
     "10D": {
       "n": 987,
@@ -21,17 +21,17 @@
       "note": "fewer than 20 scored dates: no interval yet"
     },
     "1D": {
-      "n": 1974,
-      "n_dates": 4,
-      "log_loss": 1.0403870126525223,
-      "log_loss_prior": 1.065426686971331,
-      "gain_vs_prior": 0.025039674318808602,
-      "auroc_up_vs_down": 0.48947641563833466,
-      "hit_rate_argmax": 0.46403242147923,
+      "n": 2451,
+      "n_dates": 5,
+      "log_loss": 1.041923993360767,
+      "log_loss_prior": 1.0691741126664167,
+      "gain_vs_prior": 0.0272501193056498,
+      "auroc_up_vs_down": 0.5354010642491132,
+      "hit_rate_argmax": 0.4545083639330885,
       "class_freq": [
-        0.33789260385005065,
-        0.4645390070921986,
-        0.19756838905775076
+        0.2807017543859649,
+        0.4545083639330885,
+        0.2647898816809465
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet"

@@ -1,28 +1,28 @@
 {
   "version": "v3_alpha",
-  "scored_rows": 10302,
+  "scored_rows": 10795,
   "first_asof": "2026-11-09",
   "last_asof": "2026-12-07",
   "by_horizon": {
     "10D": {
-      "n": 2452,
-      "n_dates": 5,
-      "log_loss": 1.0307731812122995,
-      "log_loss_prior": 1.0727756885157356,
-      "gain_vs_prior": 0.04200250730343602,
-      "auroc_up_vs_down": 0.5760421128157821,
-      "hit_rate_argmax": 0.5142740619902121,
+      "n": 2945,
+      "n_dates": 6,
+      "log_loss": 1.0499543269584857,
+      "log_loss_prior": 1.0862493287810866,
+      "gain_vs_prior": 0.036295001822600925,
+      "auroc_up_vs_down": 0.5099332040508511,
+      "hit_rate_argmax": 0.4855687606112054,
       "class_freq": [
-        0.3470636215334421,
-        0.5220228384991843,
-        0.13091353996737357
+        0.37521222410865873,
+        0.4964346349745331,
+        0.12835314091680816
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
-        "dates": 5,
-        "mean_rank_ic": 0.06091153104340624,
-        "mean_quintile_spread_gross": 0.009869911232008328,
+        "dates": 6,
+        "mean_rank_ic": -0.007994050288491103,
+        "mean_quintile_spread_gross": -0.004749875474464183,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },

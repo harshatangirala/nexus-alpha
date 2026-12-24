@@ -3,22 +3,22 @@
  "ranker": "v2 rank_score (ranker_v3)",
  "results": {
   "v3_fund": {
-   "sessions": 5,
-   "mean_ic": 0.03549909309548348,
-   "mean_ic_minus_ranker": 0.007511133488146618,
-   "p_ic_above_0": 0.0,
+   "sessions": 6,
+   "mean_ic": -0.008284638940593883,
+   "mean_ic_minus_ranker": 0.0014435927876592439,
+   "p_ic_above_0": 1.0,
    "p_above_ranker": 0.0,
-   "ranker_mean_ic": 0.02798795960733686,
-   "decision": "insufficient: 5 scored sessions at 20D (needs 120 for every candidate)"
+   "ranker_mean_ic": -0.009728231728253123,
+   "decision": "insufficient: 6 scored sessions at 20D (needs 120 for every candidate)"
   },
   "v3_alpha": {
-   "sessions": 4,
-   "mean_ic": 0.048409205351680085,
-   "mean_ic_minus_ranker": -0.003706894207398368,
-   "p_ic_above_0": 0.0,
+   "sessions": 5,
+   "mean_ic": -0.009871476022517634,
+   "mean_ic_minus_ranker": -0.011902517988539788,
+   "p_ic_above_0": 1.0,
    "p_above_ranker": 1.0,
-   "ranker_mean_ic": 0.02798795960733686,
-   "decision": "insufficient: 4 scored sessions at 20D (needs 120 for every candidate)"
+   "ranker_mean_ic": -0.009728231728253123,
+   "decision": "insufficient: 5 scored sessions at 20D (needs 120 for every candidate)"
   }
  }
 }

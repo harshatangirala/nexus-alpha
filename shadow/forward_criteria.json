@@ -4,20 +4,20 @@
  "results": {
   "v3_fund": {
    "sessions": 6,
-   "mean_ic": -0.008284638940593883,
-   "mean_ic_minus_ranker": 0.0014435927876592439,
+   "mean_ic": -0.007525044962872873,
+   "mean_ic_minus_ranker": 0.0023289701081688984,
    "p_ic_above_0": 1.0,
    "p_above_ranker": 0.0,
-   "ranker_mean_ic": -0.009728231728253123,
+   "ranker_mean_ic": -0.009854015071041769,
    "decision": "insufficient: 6 scored sessions at 20D (needs 120 for every candidate)"
   },
   "v3_alpha": {
    "sessions": 5,
-   "mean_ic": -0.009871476022517634,
-   "mean_ic_minus_ranker": -0.011902517988539788,
+   "mean_ic": -0.010163202551936529,
+   "mean_ic_minus_ranker": -0.012101062952953415,
    "p_ic_above_0": 1.0,
    "p_above_ranker": 1.0,
-   "ranker_mean_ic": -0.009728231728253123,
+   "ranker_mean_ic": -0.009854015071041769,
    "decision": "insufficient: 5 scored sessions at 20D (needs 120 for every candidate)"
   }
  }

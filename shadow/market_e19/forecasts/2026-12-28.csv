@@ -1,0 +1,2 @@
+asof_session,ticker,horizon,p_down,p_side,p_up,ret_q10,ret_q50,ret_q90,direction_skill_validated,reference_close,data_quality,bundle_id,run_utc,decision_utc,late
+2026-12-28,SPY,20D,0.36313,0.354143,0.282727,,,,True,738.58,universe=970; missing_share=0.00,20261106T133917_e19_refit_c55304,2026-12-29T19:31:28+00:00,2026-12-29T14:00:00+00:00,True

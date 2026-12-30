@@ -2,10 +2,10 @@
  "v1.1": {
   "chain_intact": true,
   "coverage": {
-   "sessions": 22,
-   "p_bar": 0.20454545454545456,
-   "ucl": 0.25866309499904844,
-   "dpmo": 204545.45454545456,
+   "sessions": 23,
+   "p_bar": 0.19634782608695653,
+   "ucl": 0.249642445243133,
+   "dpmo": 196347.82608695654,
    "out_of_control": [
     "2026-11-19",
     "2026-12-01",
@@ -45,10 +45,10 @@
  "v2": {
   "chain_intact": true,
   "coverage": {
-   "sessions": 18,
-   "p_bar": 0.17955555555555555,
-   "ucl": 0.23104998675393315,
-   "dpmo": 179555.55555555556,
+   "sessions": 19,
+   "p_bar": 0.17094736842105263,
+   "ucl": 0.2214551755573504,
+   "dpmo": 170947.3684210526,
    "out_of_control": [
     "2026-12-01",
     "2026-12-02",
@@ -143,7 +143,7 @@
  "market_e19": {
   "chain_intact": true,
   "coverage": {
-   "sessions": 20,
+   "sessions": 21,
    "p_bar": 0.0,
    "ucl": 3e-06,
    "dpmo": 0.0,
@@ -203,10 +203,10 @@
  "v3_alpha": {
   "chain_intact": true,
   "coverage": {
-   "sessions": 12,
-   "p_bar": 0.019,
-   "ucl": 0.03731671367904188,
-   "dpmo": 19000.0,
+   "sessions": 13,
+   "p_bar": 0.01876923076923077,
+   "ucl": 0.036976510670965634,
+   "dpmo": 18769.23076923077,
    "out_of_control": [
     "2026-11-13",
     "2026-12-17",
@@ -268,11 +268,11 @@
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "2D": {
-    "n": 7,
+    "n": 8,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "5D": {
-    "n": 6,
+    "n": 7,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    }
   }

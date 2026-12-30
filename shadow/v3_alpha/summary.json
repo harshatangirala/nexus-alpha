@@ -29,22 +29,22 @@
     "15D": {
       "n": 3431,
       "n_dates": 7,
-      "log_loss": 1.0492340697672273,
-      "log_loss_prior": 1.0778801127502449,
-      "gain_vs_prior": 0.02864604298301754,
-      "auroc_up_vs_down": 0.35592986119641323,
-      "hit_rate_argmax": 0.5088895365782571,
+      "log_loss": 1.048827148196316,
+      "log_loss_prior": 1.0775095957162022,
+      "gain_vs_prior": 0.028682447519886134,
+      "auroc_up_vs_down": 0.35748116143828323,
+      "hit_rate_argmax": 0.5100553774409793,
       "class_freq": [
-        0.3389682308364908,
-        0.5386184785776742,
-        0.12241329058583503
+        0.33809385018944915,
+        0.5392013990090353,
+        0.12270475080151559
       ],
       "gain_ci95": null,
       "note": "fewer than 20 scored dates: no interval yet",
       "rank": {
         "dates": 7,
-        "mean_rank_ic": -0.15332361621693602,
-        "mean_quintile_spread_gross": -0.03570906000894718,
+        "mean_rank_ic": -0.15265851450506993,
+        "mean_quintile_spread_gross": -0.035340779270705336,
         "note": "validation IC (2017-18) for this ranker: 1D 0.009, 5D 0.019, 10D 0.020, 20D 0.032"
       }
     },

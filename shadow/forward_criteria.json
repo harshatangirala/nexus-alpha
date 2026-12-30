@@ -4,8 +4,8 @@
  "results": {
   "v3_fund": {
    "sessions": 6,
-   "mean_ic": -0.007892738672864089,
-   "mean_ic_minus_ranker": 0.00017589757839279901,
+   "mean_ic": -0.007525044962872873,
+   "mean_ic_minus_ranker": 0.0023289701081688984,
    "p_ic_above_0": 1.0,
    "p_above_ranker": 0.0,
    "ranker_mean_ic": -0.009854015071041769,

@@ -2,12 +2,13 @@
  "v1.1": {
   "chain_intact": true,
   "coverage": {
-   "sessions": 23,
-   "p_bar": 0.19634782608695653,
-   "ucl": 0.249642445243133,
-   "dpmo": 196347.82608695654,
+   "sessions": 24,
+   "p_bar": 0.18883333333333333,
+   "ucl": 0.24134195643468687,
+   "dpmo": 188833.3333333333,
    "out_of_control": [
     "2026-11-19",
+    "2026-11-27",
     "2026-12-01",
     "2026-12-02",
     "2026-12-22"
@@ -17,12 +18,17 @@
   "acknowledged": [],
   "log_loss_gain_xmr": {
    "10D": {
-    "n": 12,
+    "n": 13,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "1D": {
-    "n": 18,
-    "status": "fewer than 20 matured sessions: chart not yet defined"
+    "n": 20,
+    "centre": 0.028443578332217122,
+    "sigma": 0.02383494417985134,
+    "ucl": 0.09994841087177114,
+    "lcl": -0.04306125420733689,
+    "rule1_beyond_3sigma": [],
+    "rule2_nine_same_side": []
    },
    "1M": {
     "n": 9,
@@ -33,11 +39,11 @@
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "2D": {
-    "n": 18,
+    "n": 19,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "5D": {
-    "n": 16,
+    "n": 17,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    }
   }
@@ -59,7 +65,7 @@
   "acknowledged": [],
   "log_loss_gain_xmr": {
    "10D": {
-    "n": 9,
+    "n": 10,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "11D": {
@@ -83,15 +89,15 @@
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "16D": {
-    "n": 8,
+    "n": 9,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "17D": {
-    "n": 7,
+    "n": 9,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "18D": {
-    "n": 7,
+    "n": 8,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "19D": {
@@ -99,7 +105,7 @@
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "1D": {
-    "n": 15,
+    "n": 16,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "20D": {
@@ -107,35 +113,35 @@
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "2D": {
-    "n": 15,
+    "n": 16,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "3D": {
-    "n": 14,
+    "n": 15,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "4D": {
-    "n": 13,
+    "n": 15,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "5D": {
-    "n": 13,
+    "n": 14,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "6D": {
-    "n": 12,
+    "n": 13,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "7D": {
-    "n": 11,
+    "n": 13,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "8D": {
-    "n": 10,
+    "n": 12,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "9D": {
-    "n": 9,
+    "n": 11,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    }
   }
@@ -143,13 +149,13 @@
  "market_e19": {
   "chain_intact": true,
   "coverage": {
-   "sessions": 21,
+   "sessions": 22,
    "p_bar": 0.0,
    "ucl": 3e-06,
    "dpmo": 0.0,
    "out_of_control": []
   },
-  "late_rows_total": 7,
+  "late_rows_total": 8,
   "acknowledged": [],
   "log_loss_gain_xmr": {
    "20D": {
@@ -217,7 +223,7 @@
   "acknowledged": [],
   "log_loss_gain_xmr": {
    "10D": {
-    "n": 7,
+    "n": 8,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "15D": {
@@ -229,7 +235,7 @@
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "5D": {
-    "n": 10,
+    "n": 11,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    }
   }
@@ -237,10 +243,10 @@
  "v1.2": {
   "chain_intact": true,
   "coverage": {
-   "sessions": 12,
-   "p_bar": 0.3435,
-   "ucl": 0.4072113765351213,
-   "dpmo": 343500.0,
+   "sessions": 14,
+   "p_bar": 0.2967142857142857,
+   "ucl": 0.35800171126481967,
+   "dpmo": 296714.2857142857,
    "out_of_control": [
     "2026-11-06",
     "2026-12-01",
@@ -252,11 +258,11 @@
   "acknowledged": [],
   "log_loss_gain_xmr": {
    "10D": {
-    "n": 4,
+    "n": 5,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "1D": {
-    "n": 8,
+    "n": 9,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "1M": {
@@ -268,21 +274,21 @@
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "2D": {
-    "n": 8,
+    "n": 9,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    },
    "5D": {
-    "n": 7,
+    "n": 8,
     "status": "fewer than 20 matured sessions: chart not yet defined"
    }
   }
  },
  "alerts": [
   "v1.1: 114 late rows (forecasts after decision time)",
-  "v1.1: coverage out of control on ['2026-11-19', '2026-12-01', '2026-12-02', '2026-12-22']",
+  "v1.1: coverage out of control on ['2026-11-19', '2026-11-27', '2026-12-01', '2026-12-02', '2026-12-22']",
   "v2: 414 late rows (forecasts after decision time)",
   "v2: coverage out of control on ['2026-12-01', '2026-12-02', '2026-12-22']",
-  "market_e19: 7 late rows (forecasts after decision time)",
+  "market_e19: 8 late rows (forecasts after decision time)",
   "v3_fund: coverage out of control on ['2026-11-13']",
   "v3_alpha: 3444 late rows (forecasts after decision time)",
   "v3_alpha: coverage out of control on ['2026-11-13', '2026-12-17', '2026-12-23']",
